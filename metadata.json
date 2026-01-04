@@ -1,0 +1,9 @@
+{
+  "name": "Neoracle AI",
+  "description": "A high-fidelity neural network visualization and chat interface powered by Google's latest models, now with real-time weather and time awareness.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
